@@ -1,0 +1,7 @@
+# Правила gear для stressapptest (AltLinux).
+# Дерево upstream (github.com/stressapptest/stressapptest) по тегу
+# v<версия> упаковывается в stressapptest-<версия>.tar (Source0 в spec);
+# наши файлы (.gear, README-AFALINA.md, update-sources.sh) в тег upstream
+# не входят и в архив не попадают.
+spec: .gear/stressapptest.spec
+tar: v@version@:. name=@name@-@version@
